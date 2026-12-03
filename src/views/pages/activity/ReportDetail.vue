@@ -51,6 +51,10 @@ const viewMap = computed(() => {
   return `https://www.google.com/maps?q=${lat},${lng}`
 })
 
+const competitors = computed(() => {
+  return details.value?.competitors ?? []
+})
+
 const handleViewOnMap = () => {
   window.open(viewMap.value, '_blank')
 }
@@ -374,16 +378,18 @@ const isMt = computed(() => {
                       </tr>
                     </thead>
                     <tbody>
-                      <template v-for="data in details.competitors" :key="data.id">
+                      <tr v-for="data in competitors" :key="data.id" class="text-center">
+                        <td>{{ data.name }}</td>
+                        <td>{{ data.product }}</td>
+                        <td>{{ formatMoney(Number(data.price ?? 0)) }}</td>
+                        <td>{{ Number(data.qty ?? 0).toFixed(2) }}</td>
+                      </tr>
 
-                        <tr class="text-center">
-                          <td>{{ data.name }}</td>
-                          <td>{{ data.product }}</td>
-                          <td>{{ formatMoney(data.price as number) }}</td>
-                          <td>{{ data.qty?.toFixed(2) }}</td>
-                        </tr>
-
-                      </template>
+                      <tr v-if="!competitors.length">
+                        <td colspan="4" class="text-center text-muted">
+                          No competitors
+                        </td>
+                      </tr>
                     </tbody>
                   </VTable>
                 </VCol>
