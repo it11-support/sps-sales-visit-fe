@@ -12,8 +12,8 @@ importers:
         specifier: 7.1.4
         version: 7.1.4
       '@casl/vue':
-        specifier: 3.1.0
-        version: 3.1.0(@casl/ability@7.1.4)(vue@3.5.46(typescript@5.9.3))
+        specifier: 3.1.1
+        version: 3.1.1(@casl/ability@7.1.4)(vue@3.5.46(typescript@5.9.3))
       '@floating-ui/dom':
         specifier: 1.8.0
         version: 1.8.0
@@ -316,8 +316,6 @@ importers:
         specifier: 3.3.14
         version: 3.3.14(typescript@5.9.3)
 
-  src/plugins/iconify: {}
-
 packages:
 
   '@antfu/eslint-config@10.0.0':
@@ -618,8 +616,8 @@ packages:
   '@casl/ability@7.1.4':
     resolution: {integrity: sha512-dvhWAqYkwsFoTS9bvIUvuDGi6DymI6Q40c48POXHP+PELGY6YM7zcHn+iG5jxLb3Cp5DJRTneqC168PZkOIr/Q==}
 
-  '@casl/vue@3.1.0':
-    resolution: {integrity: sha512-vX7VHeanuQfH9hLHnOzFVETFILGbkQaVHh5xAg41EyDItSTGssREpsbdVQ4SVZ1V+0CpL/YPLTMbJj9nW6fGjw==}
+  '@casl/vue@3.1.1':
+    resolution: {integrity: sha512-uWjAh1sfwU4/zuEr/kNew7N/+tQXyS25p+RiZl9/qkjI62WTyZZ1Dl0z9IaWq1wpyadie1SS4b1C1cK6eOyeBA==}
     peerDependencies:
       '@casl/ability': ^2.0.0 || ^3.0.0 || ^4.0.0 || ^5.1.0 || ^6.0.0 || ^7.0.0
       vue: ^3.0.0
@@ -5575,7 +5573,7 @@ snapshots:
     dependencies:
       '@ucast/mongo2js': 2.0.0
 
-  '@casl/vue@3.1.0(@casl/ability@7.1.4)(vue@3.5.46(typescript@5.9.3))':
+  '@casl/vue@3.1.1(@casl/ability@7.1.4)(vue@3.5.46(typescript@5.9.3))':
     dependencies:
       '@casl/ability': 7.1.4
       vue: 3.5.46(typescript@5.9.3)
