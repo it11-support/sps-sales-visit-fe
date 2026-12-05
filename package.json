@@ -15,7 +15,7 @@
   },
   "dependencies": {
     "@casl/ability": "7.1.4",
-    "@casl/vue": "3.1.0",
+    "@casl/vue": "3.1.1",
     "@floating-ui/dom": "1.8.0",
     "@formkit/drag-and-drop": "0.9.0",
     "@sindresorhus/is": "7.2.0",
