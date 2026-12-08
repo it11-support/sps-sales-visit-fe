@@ -91,7 +91,7 @@
     "esbuild": "0.28.2",
     "eslint": "^10.16.0",
     "eslint-config-airbnb-base": "15.0.0",
-    "eslint-import-resolver-typescript": "4.4.5",
+    "eslint-import-resolver-typescript": "4.4.6",
     "eslint-plugin-case-police": "2.2.1",
     "eslint-plugin-import": "2.32.0",
     "eslint-plugin-promise": "7.3.0",
