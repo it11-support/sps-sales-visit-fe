@@ -175,8 +175,8 @@ importers:
         specifier: 5.0.14
         version: 5.0.14
       '@iconify/utils':
-        specifier: 3.1.7
-        version: 3.1.7
+        specifier: 3.1.8
+        version: 3.1.8
       '@iconify/vue':
         specifier: 5.0.5
         version: 5.0.5(vue@3.5.47(typescript@5.9.3))
@@ -1163,8 +1163,8 @@ packages:
   '@iconify/types@2.0.0':
     resolution: {integrity: sha512-+wluvCrRhXrhyOmRDJ3q8mux9JkKy5SJ/v8ol2tu4FVjyYvtEzkc/3pK15ET6RKg4b4w4BmTk1+gsCUhf21Ykg==}
 
-  '@iconify/utils@3.1.7':
-    resolution: {integrity: sha512-JZHlwdID+dy+lTgbYC8NEC4zeugqeYsc6jewvzb4c58kHauJn+X7rNwQjxz5p2qSjqaEeQoLkCIQ9v/H4PK0/w==}
+  '@iconify/utils@3.1.8':
+    resolution: {integrity: sha512-+O6OVI44LJv3GEgH9SLfRiT0lII6WQtIaoUDj3/likUG8+Dc9DR6Q9UXs3d63wi7bYi+ogAlqZ/L2EhDeebHTA==}
 
   '@iconify/vue@5.0.5':
     resolution: {integrity: sha512-O4SHjEKCQ2KTupa0tOd7MIuDdi8Pg6y9fCvsqccX8nYW8Wuy+ZbEgpzw7gZTN3ThyFjY9uo29ZLZ8MQjjMJRBw==}
@@ -5979,7 +5979,7 @@ snapshots:
     dependencies:
       '@cyberalien/svg-utils': 1.2.21
       '@iconify/types': 2.0.0
-      '@iconify/utils': 3.1.7
+      '@iconify/utils': 3.1.8
       fflate: 0.8.3
       modern-tar: 0.8.6
       pathe: 2.0.3
@@ -5987,7 +5987,7 @@ snapshots:
 
   '@iconify/types@2.0.0': {}
 
-  '@iconify/utils@3.1.7':
+  '@iconify/utils@3.1.8':
     dependencies:
       '@antfu/install-pkg': 2.1.0
       '@iconify/types': 2.0.0
