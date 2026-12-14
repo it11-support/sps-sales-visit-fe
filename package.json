@@ -85,7 +85,7 @@
     "@types/node": "22.20.7",
     "@types/webfontloader": "1.6.38",
     "@typescript-eslint/eslint-plugin": "8.74.0",
-    "@typescript-eslint/parser": "8.74.0",
+    "@typescript-eslint/parser": "8.75.0",
     "@vitejs/plugin-vue": "5.2.4",
     "@vitejs/plugin-vue-jsx": "^5.1.7",
     "esbuild": "0.28.2",
